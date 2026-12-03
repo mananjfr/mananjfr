@@ -1,23 +1,37 @@
-# Hi, I'm Manan Jain 👋
+# Manan Jain
 
-B.Tech Computer Science & Engineering student at **Bennett University**, interested in **Linux systems, cybersecurity tooling, privacy software, and local AI**.
+**BTech CSE Cybersecurity Student | Exploring Computer Science, Mathematics & Space | Aspiring Technologist with Interests in Linux, Security & Systems**
 
----
-
-### 🛠️ Tech & Tools
-- **Languages:** Python, JavaScript, Bash, C
-- **Security & Systems:** Linux/Bash Hooks, `procfs`, Network & Process Telemetry, Secret Redaction
-- **AI & ML:** Local LLMs (`Ollama`, `llama.cpp`), Computer Vision (`OpenCV`, `face_recognition`)
-- **Web & Desktop:** React, Vite, Tailwind CSS, Textual TUI, CustomTkinter
+Currently pursuing B.Tech in Computer Science & Engineering (Cybersecurity) at Bennett University, Greater Noida.
 
 ---
 
-### 🚀 Featured Projects
-- **[PrivacyGuard](https://github.com/mananjfr/privacyguard)** — React + Vite privacy dashboard featuring data exposure scanning, sanitization, an encrypted vault, and an AI privacy assistant.
-- **[lostInZero](https://github.com/mananjfr/lostInZero)** — Python Smart Campus desktop suite integrating face-recognition authentication, a Lost & Found portal, and a password generator.
+### Technical Stack & Interests
+- **Languages:** Python, C, Bash, JavaScript, SQL, MATLAB
+- **Systems & Security:** Linux Systems, Shell Instrumentation, `procfs`, Network & Process Telemetry, Digital Logic & Microprocessors
+- **Core CS & Data:** Data Structures & Algorithms, Modern Database Systems, Machine Learning
+- **Frameworks & Tools:** React, Vite, Tailwind CSS, Textual, CustomTkinter, OpenCV, Firebase Firestore, Git
 
 ---
 
-### 📫 Connect
-- **LinkedIn:** [manan-jain-6b5a3231b](https://www.linkedin.com/in/manan-jain-6b5a3231b/)
+### Projects
+- **[PrivacyGuard](https://github.com/mananjfr/privacyguard)** — React + Vite privacy analysis dashboard with PII sanitization, local vault, and Gemini AI assistant.
+- **[lostInZero](https://github.com/mananjfr/lostInZero)** — Python Smart Campus desktop application featuring face recognition authentication, a Lost & Found portal, and a password generator.
+
+---
+
+### Certifications
+- **CS201: Elementary Data Structures** — Saylor University
+- **CS403: Introduction to Modern Database Systems** — Saylor University
+- **Introduction to Microprocessors** — Arm
+- **Machine Learning with MATLAB** — MathWorks
+- **Machine Learning Onramp** — MATLAB@UCL
+- **Introduction to Python** — Infosys
+- **Electronic Circuits and Number System** — Infosys
+- **Engineering Reports and Research Publishing** & **Ethics for Engineers, Patents, Copyrights & IPR** — Bennett University
+
+---
+
+### Connect
+- **LinkedIn:** [linkedin.com/in/manan-jain-6b5a3231b](https://www.linkedin.com/in/manan-jain-6b5a3231b/)
 - **Email:** mananmanages@gmail.com
