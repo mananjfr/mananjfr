@@ -15,6 +15,7 @@ Currently pursuing B.Tech in Computer Science & Engineering (Cybersecurity) at B
 ---
 
 ### Projects
+- **[ShellSense](https://github.com/mananjfr/shellsense)** — Local Linux terminal security and behavior analyzer with an interactive Textual TUI, Bash hook, secret redaction, and offline local AI.
 - **[PrivacyGuard](https://github.com/mananjfr/privacyguard)** — React + Vite privacy analysis dashboard with PII sanitization, local vault, and Gemini AI assistant.
 - **[lostInZero](https://github.com/mananjfr/lostInZero)** — Python Smart Campus desktop application featuring face recognition authentication, a Lost & Found portal, and a password generator.
 
